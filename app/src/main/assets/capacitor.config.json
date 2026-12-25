@@ -1,0 +1,13 @@
+{
+  "appId": "com.gettingoverit2.climb",
+  "appName": "Getting over it 2",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#1f292b",
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  }
+}

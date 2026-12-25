@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #1f292b;
+    color: #f4efe4;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: none;
+  }
+}
+
+.font-display {
+  font-family: 'Fraunces', Georgia, serif;
+}
+
+.font-mono-num {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Tactile cast-iron / brass world-matched HUD plaque (zero backdrop-blur over canvas) */
+.hud-plaque {
+  background: linear-gradient(180deg, rgba(31, 35, 36, 0.88) 0%, rgba(21, 24, 25, 0.92) 100%);
+  border: 1px solid rgba(214, 189, 140, 0.34);
+  box-shadow:
+    0 8px 24px rgba(10, 12, 12, 0.42),
+    inset 0 1px 0 rgba(255, 244, 214, 0.12);
+}
+
+.hud-icon-btn {
+  background: linear-gradient(180deg, rgba(37, 42, 43, 0.9) 0%, rgba(24, 27, 28, 0.94) 100%);
+  border: 1px solid rgba(214, 189, 140, 0.32);
+  box-shadow:
+    0 4px 12px rgba(0, 0, 0, 0.35),
+    inset 0 1px 0 rgba(255, 244, 214, 0.1);
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 140ms ease,
+    background-color 140ms ease;
+}
+
+.hud-icon-btn:hover {
+  border-color: rgba(235, 204, 140, 0.72);
+  background: linear-gradient(180deg, rgba(49, 55, 56, 0.94) 0%, rgba(30, 34, 35, 0.96) 100%);
+}
+
+.hud-icon-btn:active {
+  transform: scale(0.95);
+}
+
+.brass-cta {
+  background: linear-gradient(180deg, #e0a94c 0%, #c18329 100%);
+  border: 1px solid #f4cf86;
+  color: #1b1408;
+  box-shadow:
+    0 8px 24px rgba(14, 10, 4, 0.42),
+    inset 0 1px 0 rgba(255, 247, 224, 0.55);
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1), filter 150ms ease;
+}
+
+.brass-cta:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+
+.brass-cta:active {
+  transform: translateY(0) scale(0.98);
+}
+
+.title-text-shadow {
+  text-shadow: 0 2px 14px rgba(15, 19, 20, 0.45), 0 1px 2px rgba(15, 19, 20, 0.55);
+}
+
+.modal-card {
+  background: linear-gradient(180deg, #252929 0%, #191d1e 100%);
+  border: 1px solid rgba(214, 189, 140, 0.42);
+  box-shadow:
+    0 24px 64px rgba(0, 0, 0, 0.65),
+    inset 0 1px 0 rgba(255, 244, 214, 0.14);
+}
+
+@keyframes hudDropdownReveal {
+  from {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.hud-dropdown-enter {
+  animation: hudDropdownReveal 140ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hud-dropdown-enter {
+    animation: none;
+  }
+}

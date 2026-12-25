@@ -1,0 +1,6 @@
+{
+  "name": "Getting over it 2",
+  "description": "A realistic, forgiving alpine climbing physics game inspired by Getting Over It. Swing your forged hammer, hook sunlit ledges, and ascend to the summit beacon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
